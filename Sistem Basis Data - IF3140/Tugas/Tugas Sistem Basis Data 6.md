@@ -1,4 +1,4 @@
-﻿![[Pasted image 20260917192812.png]]
+![[Pasted image 20260917192812.png]]
 ![[Pasted image 20260917192826.png]]
 
 # Evaluation Plan dengan Index

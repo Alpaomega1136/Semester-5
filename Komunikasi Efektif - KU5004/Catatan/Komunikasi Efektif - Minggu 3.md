@@ -44,3 +44,4 @@ Jarak Individu dalam berkomunikasi (Allan Pease, 1981)
 - The personal zone -> berbicara dalam kegiatan sosial
 - the social zone -> berbicara dengan orang asing
 - the public zone -> berbicara dengan kelompok
+
